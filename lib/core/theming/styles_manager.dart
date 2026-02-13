@@ -16,4 +16,14 @@ class StylesManager {
     fontWeight: FontWeightHelper.regular,
     color: ColorsManager.primaryLight,
   );
+  static TextStyle googleFont24DarkBold = GoogleFonts.inter(
+    fontSize: 24.sp,
+    fontWeight: FontWeightHelper.bold,
+    color: ColorsManager.primaryDark,
+  );
+  static TextStyle googleFont20LightBold = GoogleFonts.inter(
+    fontSize: 20.sp,
+    fontWeight: FontWeightHelper.bold,
+    color: ColorsManager.primaryLight,
+  );
 }

@@ -23,7 +23,7 @@ class NewsApp extends StatelessWidget {
       builder: (context,_)=> MaterialApp(
           theme: ThemeManager.light,
           darkTheme: ThemeManager.dark,
-          themeMode: ThemeMode.light,
+          themeMode: ThemeMode.dark,
         // themeProvider.currentTheme,
           debugShowCheckedModeBanner: false,
           initialRoute:Routes.homeScreen,
