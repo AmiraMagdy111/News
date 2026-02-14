@@ -5,15 +5,18 @@ import 'package:evently/core/helpers/images_icons_svgs_manager.dart';
 import 'package:evently/core/helpers/spacing.dart';
 import 'package:evently/core/theming/colors_manager.dart';
 import 'package:evently/core/theming/styles_manager.dart';
+import 'package:evently/providers/home_providers.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:provider/provider.dart';
 
 class HomeDrawer extends StatelessWidget {
-  const HomeDrawer({super.key, required this.goToHome});
-  final void Function() goToHome;
+  const HomeDrawer({super.key,});
+  // final void Function() goToHome;
 
   @override
   Widget build(BuildContext context) {
+    var homeProvider = Provider.of<HomeProviders>(context);
     return Drawer(
       backgroundColor: ColorsManager.primaryDark,
       child: Column(
@@ -28,7 +31,10 @@ class HomeDrawer extends StatelessWidget {
           ),
           verticalSpace(16),
           InkWell(
-            onTap: (){goToHome();},
+            onTap: (){
+              homeProvider.goToCategoriesView();
+              Navigator.pop(context);
+              },
             child: Padding(
               padding: const EdgeInsets.symmetric(horizontal: 8.0),
               child: Row(

@@ -13,7 +13,17 @@ class StylesManager {
   );
   static TextStyle googleFont20LightMedium = GoogleFonts.inter(
     fontSize: 20.sp,
-    fontWeight: FontWeightHelper.regular,
+    fontWeight: FontWeightHelper.medium,
+    color: ColorsManager.primaryLight,
+  );
+  static TextStyle googleFont16LightMedium = GoogleFonts.inter(
+    fontSize: 16.sp,
+    fontWeight: FontWeightHelper.medium,
+    color: ColorsManager.primaryLight,
+  );
+  static TextStyle googleFont14LightMedium = GoogleFonts.inter(
+    fontSize: 14.sp,
+    fontWeight: FontWeightHelper.medium,
     color: ColorsManager.primaryLight,
   );
   static TextStyle googleFont24DarkBold = GoogleFonts.inter(
@@ -25,5 +35,15 @@ class StylesManager {
     fontSize: 20.sp,
     fontWeight: FontWeightHelper.bold,
     color: ColorsManager.primaryLight,
+  );
+  static TextStyle googleFont16LightBold = GoogleFonts.inter(
+    fontSize: 16.sp,
+    fontWeight: FontWeightHelper.bold,
+    color: ColorsManager.primaryLight,
+  );
+  static TextStyle googleFont12GrayMedium = GoogleFonts.inter(
+    fontSize: 12.sp,
+    fontWeight: FontWeightHelper.medium,
+    color: ColorsManager.secondaryGrey,
   );
 }
